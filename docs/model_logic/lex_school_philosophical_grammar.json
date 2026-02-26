@@ -1,0 +1,118 @@
+{
+  "id": "axiom_hive.framework.lex_school_philosophical_grammar",
+  "title": "Lex School of Philosophical Grammar",
+  "version": "1.0.0",
+  "attribution_notice": "Authorship & attribution remain with Nicholas Michael Grossi / Alexis M Adams.",
+  "purpose": {
+    "summary": "Framework for prompt engineering that treats grammatical structure as a systematic science.",
+    "thesis": "Language is treated as a measurable discipline with systematic principles (not intuition) by aligning nouns/verbs with scientific pedagogy and strategic technical leadership models."
+  },
+  "core_concepts": {
+    "science_definition": {
+      "root": "scientia",
+      "adopted_refinement": "collective discipline of study or learning acquired through the scientific method",
+      "stance": "treat grammar as a 'hard science' emphasizing measurement and systematic process"
+    },
+    "mathesis": {
+      "definition": "science of establishing a systematic order for things",
+      "mandate": "use formal methods to achieve exact results"
+    },
+    "pedagogy": {
+      "ngss": {
+        "intent": "comprehensive, coherent, rigorous learning experiences",
+        "prompt_translation": "prompts must architect a learning experience for the model (sequence of activities + examples + formative checks)"
+      },
+      "gifted_learning": {
+        "intent": "rigorous activities that excite; move beyond naive understanding",
+        "prompt_translation": "multi-layer instructions that push toward integrated knowledge of structures/behaviors/mechanisms"
+      },
+      "simscientists": {
+        "intent": "evidence-centered design (student model ↔ task model)",
+        "prompt_translation": "verbs of inquiry must elicit evidence of targeted knowledge"
+      }
+    },
+    "transparency_model": {
+      "label": "transparency as resource orchestration",
+      "prompt_translation": "make prompt data architecture explicit; orchestrate linguistic resources to convert raw data into actionable insight"
+    },
+    "content_diet": {
+      "principle": "moderation and variety are key",
+      "risk": "avoid recycling low-quality repetitive inputs ('drink its own bathwater')"
+    }
+  },
+  "grammar_mapping": {
+    "nouns": {
+      "role": "static data architecture / physical sciences",
+      "requirements": [
+        "define nouns precisely",
+        "prefer empirically testable nouns over vague labels",
+        "link nouns to performance expectations when possible"
+      ],
+      "categories": [
+        {
+          "category": "entity_nouns",
+          "equivalent": "data_architecture",
+          "function": "define core objects and their properties"
+        },
+        {
+          "category": "structural_nouns",
+          "equivalent": "physical_sciences",
+          "function": "establish constants and physical constraints"
+        },
+        {
+          "category": "value_nouns",
+          "equivalent": "animating_principles",
+          "function": "define honor/equity/excellence as structural values"
+        },
+        {
+          "category": "environmental_nouns",
+          "equivalent": "earth_and_space_sciences",
+          "function": "situate nouns within a global/systemic context"
+        }
+      ]
+    },
+    "verbs": {
+      "role": "dynamic engineering applications (causal/temporal interaction)",
+      "verbs_of_inquiry": [
+        "extract",
+        "process",
+        "architect",
+        "engineer",
+        "diagnose",
+        "reflect",
+        "accelerate",
+        "steer"
+      ],
+      "mandate": "verbs must be goal-coupled and designed to elicit measurable evidence of targeted knowledge"
+    }
+  },
+  "implementation_steps": [
+    {
+      "step": 1,
+      "name": "Sequence of activities (establish nouns)",
+      "actions": [
+        "identify performance expectations",
+        "develop a task model (evidence-centered design)",
+        "apply mathesis (systematic order for nouns)"
+      ]
+    },
+    {
+      "step": 2,
+      "name": "Causal interaction (deploy verbs)",
+      "actions": [
+        "dynamic scaffolding",
+        "lock verbs onto objective",
+        "formative assessment loops (immediate feedback)"
+      ]
+    },
+    {
+      "step": 3,
+      "name": "Resource orchestration (transparency and leadership)",
+      "actions": [
+        "open communication",
+        "convert outputs to actionable insights",
+        "sustainability audit (efficiency + long-term planning)"
+      ]
+    }
+  ]
+}

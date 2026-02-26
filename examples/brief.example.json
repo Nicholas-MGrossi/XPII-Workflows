@@ -1,0 +1,24 @@
+{
+  "title": "Example Asset — PCAW Demonstration",
+  "objective_category": "Education",
+  "primary_kpi": "Saves",
+  "secondary_kpis": ["Shares"],
+  "audience": "Operators who publish without a deterministic workflow",
+  "problem_statement": "Publishing without a defined goal and KPI produces unpredictable outcomes.",
+  "takeaway": "A PCAW gate system enforces intent, QA, and measurement before publishing.",
+  "angle": "teach",
+  "format_platform": "Instagram carousel",
+  "hook": "If you can’t name the KPI before you create, you’re gambling.",
+  "outline": {
+    "hook": "State the KPI problem",
+    "tension": "Describe wasted creation cycles",
+    "shift": "Introduce PCAW gates",
+    "proof": "Show brief + QA log",
+    "cta": "Save and apply PCAW"
+  },
+  "cta": "Save this and run PCAW before your next post.",
+  "assets_needed": ["carousel design", "caption copy"],
+  "licensing_permissions_notes": "No third-party media.",
+  "publish_datetime": "",
+  "measurement_window": "72h"
+}

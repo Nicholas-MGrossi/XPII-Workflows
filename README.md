@@ -27,9 +27,24 @@ If any gate fails, the asset is revised or scrapped. No “random posting.”
 4. Long-form primitive article: `docs/CAPABILITY_LATTICE.md`
 5. AI safety architecture framework: `docs/AI_LOGIC_ARCHITECTURE_VECTORS.md`
 6. Agent card (will-less engine): `docs/AGENT_CARD_WILL_LESS_ARTIFACT_ENGINE.md`
+7. Prompt engineering framework: `docs/LEX_SCHOOL_PHILOSOPHICAL_GRAMMAR.md`
+
+## Working apps
+This repo includes a minimal working app (PowerShell CLI) that makes parts of the workflow executable.
+
+- CLI entrypoint: `apps/axiom-hive-cli/axiom.ps1`
+- CLI usage: `apps/axiom-hive-cli/README.md`
+
+Run (from repo root):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File apps/axiom-hive-cli/axiom.ps1 help
+```
 
 ## Repository structure
+- `apps/` — working apps (currently: PowerShell CLI)
 - `docs/` — workflow documents and templates
+- `examples/` — sample inputs for the apps
 - `.github/` — issue and PR templates
 - `SECURITY.md` — security policy and reporting
 - `CONTRIBUTING.md` — contribution and review rules
